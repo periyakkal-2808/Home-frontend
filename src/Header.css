@@ -1,0 +1,112 @@
+.scroll-container {
+  background-color: #ffffff;
+  color: #111111;
+  font-size: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Main black navbar */
+.header-container {
+  background-color: #050505;
+  color: #ffffff;
+  padding: 14px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo image */
+.logo img {
+  height: 45px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Center menu links */
+.menu {
+  display: flex;
+  gap: 28px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: color 0.2s ease;
+}
+
+.menu a:hover {
+  color: #4da6ff;
+}
+
+/* Right-side icons */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.icons span,
+.icons a {
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.icons span:hover,
+.icons a:hover {
+  color: #4da6ff;
+}
+
+/* Cart item counter badge */
+.cart-count {
+  background-color: #ffffff;
+  color: #050505;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  margin-left: 5px;
+}
+
+/* Expandable search bar */
+.search-box {
+  background-color: #111111;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  border-top: 1px solid #222222;
+}
+
+.search-box input {
+  width: 320px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 8px 16px;
+  background-color: #4da6ff;
+  color: #050505;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #70b8ff;
+}

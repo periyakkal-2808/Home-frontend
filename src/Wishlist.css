@@ -1,0 +1,85 @@
+.wish-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  min-height: 55vh;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.empty-wish {
+  color: #666666;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+.wish-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.wish-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.wish-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.wish-card h4 {
+  font-size: 15px;
+  margin: 10px 0 4px;
+  color: #111111;
+}
+
+.wish-price {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.wish-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.move-cart-btn,
+.remove-wish-btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.move-cart-btn {
+  background: #050505;
+  color: #ffffff;
+  border: none;
+}
+
+.remove-wish-btn {
+  background: #ffffff;
+  color: #ff3b3b;
+  border: 1px solid #ff3b3b;
+}
+
+@media (max-width: 900px) {
+  .wish-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .wish-grid {
+    grid-template-columns: 1fr;
+  }
+}

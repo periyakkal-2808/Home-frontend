@@ -1,0 +1,76 @@
+.add-page {
+  background-color: #f4f4f6;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.add-card {
+  max-width: 650px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+}
+
+.add-card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 22px;
+  color: #111111;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.add-form label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #222222;
+  margin: 10px 0 6px;
+}
+
+.add-form input,
+.add-form select,
+.add-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.add-form input:focus,
+.add-form select:focus,
+.add-form textarea:focus {
+  border-color: #050505;
+}
+
+.submit-product-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #050505;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-product-btn:hover {
+  background-color: #222222;
+}
+
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

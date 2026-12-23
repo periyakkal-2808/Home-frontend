@@ -1,0 +1,162 @@
+.track-page {
+  background: #f4f4f6;
+  min-height: 75vh;
+  padding-bottom: 50px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.track-banner {
+  background: linear-gradient(135deg, #050505, #18202c);
+  color: #fff;
+  text-align: center;
+  padding: 45px 20px 75px;
+}
+
+.live-pill {
+  background: rgba(77, 166, 255, 0.2);
+  color: #4da6ff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.track-banner h2 {
+  margin: 10px 0 20px;
+  font-size: 26px;
+}
+
+.track-bar {
+  max-width: 440px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 30px;
+  padding: 5px 6px 5px 16px;
+  display: flex;
+  align-items: center;
+  color: #555;
+}
+
+.track-bar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+.track-bar button {
+  background: #4da6ff;
+  color: #050505;
+  border: none;
+  border-radius: 25px;
+  padding: 9px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.quick-btns {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #aaa;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.quick-btns button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 3px 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Floating Card */
+.track-card {
+  max-width: 720px;
+  margin: -40px auto 0;
+  background: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.card-top h3 { margin: 0; font-size: 19px; }
+.card-top p { margin: 4px 0 0; font-size: 13px; color: #555; }
+
+.est-badge {
+  background: #eaf4ff;
+  color: #0066cc;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Steps */
+.steps-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 28px 0;
+  text-align: center;
+}
+
+.step-box {
+  flex: 1;
+  color: #aaa;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.step-icon {
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 6px;
+  border-radius: 50%;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.step-box.done { color: #111; }
+.step-box.done .step-icon {
+  background: #4da6ff;
+  color: #050505;
+  box-shadow: 0 0 0 4px rgba(77, 166, 255, 0.25);
+}
+
+/* Timeline */
+.logs-box {
+  border-top: 1px solid #eee;
+  padding-top: 18px;
+}
+
+.logs-box h4 { margin: 0 0 14px; font-size: 15px; }
+
+.log-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: #666;
+  font-size: 13px;
+}
+
+.log-row.latest { color: #111; }
+.log-row.latest svg { color: #4da6ff; }
+.log-row b { display: block; }
+.log-row span { font-size: 11px; color: #888; }
