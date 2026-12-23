@@ -36,7 +36,7 @@ const AddProduct = ({ addProduct }) => {
     };
 
     try {
-      await axios.post('http://localhost:5000/api/products', productData);
+      await axios.post('https://order-backend-gcpa.onrender.com', productData);
     } catch (err) {
       console.log('Saved locally:', err.message);
     }
